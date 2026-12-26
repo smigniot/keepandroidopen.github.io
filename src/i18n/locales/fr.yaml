@@ -168,7 +168,7 @@ flow_summary: >-
   Neuf étapes. Un délai de réflexion obligatoire de 24 heures. *Pour installer un logiciel sur un appareil qui vous appartient.*
 # [en] flow_detail: "Worse: this flow runs entirely through **Google Play Services**, not the Android OS. Google can change it, tighten it, or kill it at any time, with no OS update required and no consent needed."
 flow_detail: >-
-  Pire encore : ce processus passe entièrement par les services **Google Play**, et non par le système d’exploitation Android. Google peut le modifier, le restreindre ou le supprimer à tout moment, sans avoir besoin de mettre à jour du système d’exploitation ou du moindre consentement.
+  Pire encore : ce processus passe entièrement par les services **Google Play**, et non par le système d’exploitation Android. Google peut le modifier, le restreindre ou le supprimer à tout moment, sans avoir besoin de mettre à jour le système d’exploitation ou du moindre consentement.
 # [en] precedent_heading: "This is bigger than Android"
 precedent_heading: "Ça dépasse Android"
 # [en] precedent_pullquote: "If Google can retroactively lock down billions of devices that were sold as open platforms, every hardware manufacturer on the planet is watching."
